@@ -13,7 +13,7 @@
 # // DOSSIER :: PARALLAX-09
 subject:      "Soren Vance // 0x00"
 affiliation:  "Parallax Atelier [Blacksite-09]"
-coordinates:  "REDACTED // Bouncing off UTC+8"
+coordinates:  "REDACTED // Geo-Sync Relay · 35,786 km"
 directive:    "Build autonomous machines, bend spatial reality, leave no trace"
 advisory:     "4,000+ commits in the dark. You are only seeing the shadow."
 ```
